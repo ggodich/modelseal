@@ -1,0 +1,52 @@
+"""Evaluation tests for the spot check. Written by: <your name>, <date>.
+
+Expected values (computed by hand before the experiment):
+    EVAL-T1 ...
+    EVAL-T2 ...
+    EVAL-B1 ...
+    EVAL-B2 ...
+    EVAL-I1 ...
+    EVAL-I2 ...
+"""
+
+import pytest
+
+from modelseal.manifest import build_manifest, sign_manifest
+from modelseal.spotcheck import (chunks_for_budget, detection_probability,
+                                 required_sample_size, select_chunks, spot_check)
+from tests.conftest import flip
+
+
+@pytest.fixture
+def signed(model_file, key):
+    return sign_manifest(build_manifest(model_file, 1024), key)
+
+
+# EVAL-T1 (typical): <what situation, what you expect>
+def test_eval_t1():
+    ...
+
+
+# EVAL-T2 (typical):
+def test_eval_t2(model_file, signed, key):
+    ...
+
+
+# EVAL-B1 (boundary):
+def test_eval_b1():
+    ...
+
+
+# EVAL-B2 (boundary):
+def test_eval_b2(model_file, signed, key):
+    ...
+
+
+# EVAL-I1 (invalid input):
+def test_eval_i1():
+    ...
+
+
+# EVAL-I2 (invalid input):
+def test_eval_i2(model_file, signed, key):
+    ...
