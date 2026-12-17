@@ -72,6 +72,8 @@ Written on: 17.12.2026
 | AC-6 | If the manifest is edited, verify reports the manifest is invalid, never OK | edit JSON, run verify |
 | AC-7 | With a wrong key, verify reports the manifest is invalid, never OK | change MODELSEAL_KEY |
 | AC-8 | Moving the file to another folder without changing it still gives OK | copy file, run verify |
+| AC-9 | If a tampered chunk is in the sample, spot check reports TAMPERED | eval test |
+| AC-10 | If all chunks are checked and at least one is tampered, detection probability is 100% | eval test |
 
 ## 8. Test cases
 
