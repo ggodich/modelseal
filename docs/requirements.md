@@ -60,18 +60,18 @@ chunk selection, and the spot check itself.
 > (by a test, a command, or a measurement). Record the date you wrote them.
 > Cover both the Week 1 prototype and the Week 2 spot check.
 
-Written on: ____________
+Written on: 17.12.2026
 
 | ID | Acceptance criterion | How it is checked |
 |---|---|---|
-| AC-1 | | |
-| AC-2 | | |
-| AC-3 | | |
-| AC-4 | | |
-| AC-5 | | |
-| AC-6 | | |
-| AC-7 | | |
-| AC-8 | | |
+| AC-1 | If the model file is unchanged, verify reports OK | demo, step 3 |
+| AC-2 | If bytes inside a chunk are changed, verify reports TAMPERED and the chunk number | tamper.py + verify |
+| AC-3 | If the file is truncated, verify reports TAMPERED | cut the file, run verify |
+| AC-4 | If extra data is appended, verify reports TAMPERED | append bytes, run verify |
+| AC-5 | If two chunks are swapped, verify reports TAMPERED | swap chunks, run verify |
+| AC-6 | If the manifest is edited, verify reports the manifest is invalid, never OK | edit JSON, run verify |
+| AC-7 | With a wrong key, verify reports the manifest is invalid, never OK | change MODELSEAL_KEY |
+| AC-8 | Moving the file to another folder without changing it still gives OK | copy file, run verify |
 
 ## 8. Test cases
 
