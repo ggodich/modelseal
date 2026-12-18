@@ -1,5 +1,5 @@
 metric,A,B
-implementation_min,,
-verification_min,,
-correction_min,,
-defects,,
+implementation_min,1.2,2.0
+verification_min,0.5,0.5
+correction_min,0,0
+defects,0,0

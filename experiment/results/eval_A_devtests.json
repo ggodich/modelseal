@@ -1,0 +1,41 @@
+{
+  "tag": "A_devtests",
+  "implementation": "C:\\Users\\itube\\OneDrive\\Desktop\\\u043c\u0433\\AI\\modelseal\\experiment\\A\\spotcheck.py",
+  "run_at": "2026-12-18T22:30:04+00:00",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "tpr_percent": 100.0,
+  "cases": [
+    {
+      "test": "test_dev_t1_probability_and_sample_size",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_dev_t2_clean_file_spot_check",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_dev_b1_probability_limits",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_dev_b2_budget_below_one_chunk",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_dev_i1_invalid_sample_size_arguments",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_dev_i2_k_and_budget_exclusive",
+      "outcome": "passed",
+      "message": ""
+    }
+  ]
+}

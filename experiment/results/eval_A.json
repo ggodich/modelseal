@@ -1,0 +1,41 @@
+{
+  "tag": "A",
+  "implementation": "C:\\Users\\itube\\OneDrive\\Desktop\\\u043c\u0433\\AI\\modelseal\\experiment\\A\\spotcheck.py",
+  "run_at": "2026-12-18T22:25:46+00:00",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "tpr_percent": 100.0,
+  "cases": [
+    {
+      "test": "test_eval_t1",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_eval_t2",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_eval_b1",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_eval_b2",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_eval_i1",
+      "outcome": "passed",
+      "message": ""
+    },
+    {
+      "test": "test_eval_i2",
+      "outcome": "passed",
+      "message": ""
+    }
+  ]
+}
