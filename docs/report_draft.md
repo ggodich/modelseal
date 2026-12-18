@@ -2,7 +2,7 @@
 
 Student: Iliyas ____, 7M06106 Secure Software Engineering, AITU
 Course: AI-Assisted Software Development, Practical Assignment 1
-Repository: ____ (Week 1 commit `_______`, final commit `_______`)
+Repository: ____ (Week 1 commit `1fa152c`, final commit `_______`)
 
 ---
 

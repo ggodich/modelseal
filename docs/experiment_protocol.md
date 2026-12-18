@@ -17,7 +17,7 @@ generated with minimal context (A). H0: there is no difference.
 
 ## Before you start
 
-1. Week 1 is committed. Write down its commit hash here: `__________`.
+1. Week 1 is committed. Write down its commit hash here: `1fa152c`.
 2. Acceptance criteria and evaluation tests are written and stored locally, **not committed yet**.
 3. `python experiment/build_prompts.py` generated `experiment/A/prompt_A.md` and `experiment/B/prompt_B.md`. Commit the two prompts.
 4. Pick the model and write it down: name and version, interface (claude.ai chat / API / Claude Code), date.
